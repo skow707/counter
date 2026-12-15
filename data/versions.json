@@ -409,11 +409,24 @@
       "changeKey": "content-sha256:91a38b8e1d16c04e19756a38488d01b451526fcfadc2ea959ba24603b97cbe31",
       "primaryContentHash": "5a833cede4b785b8ebaf3d93e34fe2bd46fc8c0fc59b816028ee4690f606d8d5",
       "secondaryContentHash": "be1a47960409c492b5ce695f462675435f80a6626572baf9b3f6bb404b91a46b"
+    },
+    {
+      "id": 36,
+      "versionNumber": 36,
+      "detectedAt": "2026-12-15T07:59:40.161Z",
+      "sourceUrl": "https://www.abarc.it/totem/, https://www.abarc.it/wp-content/uploads/2026/12/20261214-calendario2026.pdf",
+      "lastModified": "Mon, 14 Dec 2026 22:28:08 GMT",
+      "etag": null,
+      "contentHash": "69f9cb049ab404ef3190845078a0c6323931fcdcb58cfec32bedec8eac0465db",
+      "contentType": "application/pdf",
+      "changeKey": "content-sha256:69f9cb049ab404ef3190845078a0c6323931fcdcb58cfec32bedec8eac0465db",
+      "primaryContentHash": "366951826e9d4302b11f2088e387ed5e407f19b8a390d1fb249e15017822cb27",
+      "secondaryContentHash": "ebf277f9b579ca0a1213a5179d06004a0831ce067f8bd7d9dbe2c457774b757f"
     }
   ],
   "lastCheck": {
-    "checkedAt": "2026-12-14T10:46:58.700Z",
-    "status": "unchanged",
-    "lastModified": "Wed, 02 Dec 2026 23:01:18 GMT"
+    "checkedAt": "2026-12-15T07:59:40.161Z",
+    "status": "changed",
+    "lastModified": "Mon, 14 Dec 2026 22:28:08 GMT"
   }
 }
